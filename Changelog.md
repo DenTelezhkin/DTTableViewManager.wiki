@@ -1,4 +1,3 @@
-
 ## 0.0.4
 
 * Added human readable logging and some exceptions to warn programmer ahead of problems
