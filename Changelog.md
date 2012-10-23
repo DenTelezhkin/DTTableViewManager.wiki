@@ -1,0 +1,12 @@
+
+## 0.0.4
+
+* Added human readable logging and some exceptions to warn programmer ahead of problems
+* Added MIT license
+
+## 0.0.3
+
+* Added option to disable reusing table view cells
+* Added support for creating cells from custom NIB. I use registerNib method to do that. 
+* You can now use DTTableViewManager as a property on your UIViewController. This way you can move away from subclassing. ExampleTableViewController does just that.
+* Added some neat examples =)
