@@ -1,3 +1,8 @@
+## 0.0.6
+
+* Added ARC-support.
+* Now using much cleaner GCD singleton. 
+
 ## 0.0.5
 
 * Simplified mapping for custom NIB's. Now only one method required.
