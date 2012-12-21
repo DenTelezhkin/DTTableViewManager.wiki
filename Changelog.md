@@ -1,3 +1,9 @@
+## 0.1.0
+
+* Added documentation, available to view online or install locally
+* Refactor some protocols, class names. 
+* Fix minor bugs
+
 ## 0.0.6
 
 * Added ARC-support.
