@@ -1,3 +1,9 @@
+## 0.1.1
+
+* Moar tests!
+* Removed NSObject protocol inheritance from DTTableViewModelTransfer protocol.
+* Added console warning for the case of nil delegate passed to DTTableViewManager.
+
 ## 0.1.0
 
 * Added documentation, available to view online or install locally
