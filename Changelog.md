@@ -1,3 +1,7 @@
+## 0.1.2
+
+* Added ability to install from cocoapods.
+
 ## 0.1.1
 
 * Moar tests!
