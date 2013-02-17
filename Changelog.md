@@ -1,3 +1,8 @@
+## 0.1.3
+
+* fixed bug with adding the same item several times.
+* removed setObjectMappingDictionary method.
+
 ## 0.1.2
 
 * Added ability to install from cocoapods.
