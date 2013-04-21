@@ -1,3 +1,9 @@
+## 0.2.0
+
+* Added ability to create custom header/footer views. On iOS 5, use UIView for header/footer views. If you support only iOS 6 and higher, use UITableViewHeaderFooterView class.
+* Added ability to reuse header and footer views (iOS 6).
+* Inserting item at illegal indexPath should no longer crash, failure will be logged to console.
+
 ## 0.1.3
 
 * fixed bug with adding the same item several times.
