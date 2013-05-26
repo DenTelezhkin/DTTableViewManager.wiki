@@ -1,3 +1,10 @@
+## 1.0.0
+
+* Better mapping methods. 
+* Automatically check for existance of nib file when registering cell, header or footer class
+* Added convinience class DTTableViewCell, a subclass of UITableViewCellm that conforms to DTTableViewModelTransfer protocol
+* Section header/footer titles and section header/footer models are now a public properties
+
 ## 0.2.0
 
 * Added ability to create custom header/footer views. On iOS 5, use UIView for header/footer views. If you support only iOS 6 and higher, use UITableViewHeaderFooterView class.
