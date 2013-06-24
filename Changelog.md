@@ -1,3 +1,9 @@
+## 1.1.0
+
+* Added powerful and easy search
+* DTCellFactory is no more a singleton, and is created as a separate object
+* Removed ability to use DTTableViewManager as a separate datasource object
+
 ## 1.0.0
 
 * Better mapping methods. 
