@@ -1,3 +1,7 @@
+## 1.2.0
+* Added support for Foundation data models. Supported classes: NSString, NSMutableString, NSNumber, NSDictionary, NSMutableDictionary, NSArray, NSMutableArray.
+* Option to not reuse cells is removed.
+
 ## 1.1.0
 
 * Added powerful and easy search
