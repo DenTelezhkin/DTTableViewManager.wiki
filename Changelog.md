@@ -12,7 +12,7 @@
 
 * Better mapping methods. 
 * Automatically check for existance of nib file when registering cell, header or footer class
-* Added convinience class DTTableViewCell, a subclass of UITableViewCellm that conforms to DTTableViewModelTransfer protocol
+* Added convinience class DTTableViewCell, a subclass of UITableViewCell, that conforms to DTTableViewModelTransfer protocol
 * Section header/footer titles and section header/footer models are now a public properties
 
 ## 0.2.0
