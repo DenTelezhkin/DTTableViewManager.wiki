@@ -4,7 +4,7 @@ Unfortunately, there's a little problem with that. Many of foundation classes in
 
 DTTableViewManager relies on class names when managing mapping, which is why this case needs to be resolved in a special way.
 
-[1.2.0 release](https://github.com/DenHeadless/DTTableViewManager/tree/1.2.0) introduces support for data models of following classes:
+[1.3.0 release](https://github.com/DenHeadless/DTTableViewManager/tree/1.2.0) introduces support for data models of following classes:
 * NSString 
 * NSMutableString
 * NSNumber
@@ -12,6 +12,7 @@ DTTableViewManager relies on class names when managing mapping, which is why thi
 * NSMutableDictionary
 * NSArray 
 * NSMutableArray 
+* NSDate
 
 Keep in mind, however, that all these classes are treated like their immutable variants while mapping.
 
