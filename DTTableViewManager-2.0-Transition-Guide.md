@@ -2,10 +2,10 @@ DTTableViewManager 2.0 is a major update to the framework, introducing big chang
 
 # Data storage
 
-DTTableViewManager 1.x stored all data models as simple array of arrays. That was fine, however it allowed very small customization capability, and disallowed working with CoreData/NSFetchedResultsController. Which is why, in 2.0 data storage has been moved to separate class. Two implementations of data storage are provided:
+DTTableViewManager 1.x stored all data models as simple array of arrays. That was fine, however it allowed very small customization capability, and disallowed working with CoreData/NSFetchedResultsController. Which is why, in 2.0 data storage has been moved to separate classes and [separate repo](https://github.com/DenHeadless/DTModelStorage). Two implementations of data storage are provided:
 
 * `DTTableViewMemoryStorage`
-* `DTTableViewCoreDataStorage`
+* `DTCoreDataStorage`
 
 ### DTTableViewMemoryStorage
 
@@ -18,22 +18,22 @@ So, here's what adding new table items looked on 1.x:
 
 And here's how it will look like in 2.0:
 ```objective-c
-[[self memoryStorage] addTableItems:@[model1, model2]];
+[[self memoryStorage] addItems:@[model1, model2]];
 ```
 
-### DTTableViewCoreDataStorage
+### DTCoreDataStorage
 
-`DTTableViewCoreDataStorage` is brand new class, that allows easily present CoreData models, using NSFetchedResultsController. Workflow for doing that would be as follows:
+`DTCoreDataStorage` is brand new class, that allows easily present CoreData models, using NSFetchedResultsController. Workflow for doing that would be as follows:
 
 * Create NSFetchedResultsController instance 
-* Create `DTTableViewCoreDataStorage` instance and assign it to `DTTableViewController` subclass `dataStorage` property
+* Create `DTCoreDataStorage` instance and assign it to `DTTableViewController` subclass `dataStorage` property
 
 ```objective-c
     NSFetchedResultsController * controller = ...;
-    self.dataStorage = [DTTableViewCoreDataStorage storageWithFetchResultsController:controller];
+    self.dataStorage = [DTCoreDataStorage storageWithFetchResultsController:controller];
 ```
 
-`DTTableViewCoreDataStorage` will automatically track all changes, that are reported by NSFetchedResultsController, and will transfer information about updates to `DTTableViewController` subclass to properly update UITableView.
+`DTCoreDataStorage` will automatically track all changes, that are reported by NSFetchedResultsController, and will transfer information about updates to `DTTableViewController` subclass to properly update UITableView.
 
 # Search
 
@@ -46,7 +46,7 @@ Previously, in 1.x all table models were queried with method
 
 to determine, whether they should show in current search results. When `DTTableViewMemoryStorage` used, this does not change. 
 
-For `DTTableViewCoreDataStorage`, however, you will need to subclass it, and implement optional `<DTTableViewDataStorage>` protocol method.
+For `DTCoreDataStorage`, however, you will need to subclass it, and implement optional `<DTStorage>` protocol method.
 
 ```objective-c
 - (instancetype)searchingStorageForSearchString:(NSString *)searchString
@@ -69,7 +69,7 @@ UITableView has basically two styles of displaying section headers and section f
 You can also set header and footer models manually by retrieving `DTTableViewSectionModel` object.
 
 ```objective-c
-DTTableViewSectionModel * section = [[self memoryStorage] sectionAtIndex:0];
+DTSectionModel * section = [[self memoryStorage] sectionAtIndex:0];
 section.headerModel = <headerModel>;
 ```
 
@@ -87,7 +87,7 @@ Due to architectural change, `DTTableViewMemoryStorage` does not have any method
 @property (nonatomic, assign) UITableViewRowAnimation reloadRowAnimation;
 ```
 
-If you wish to customize animations more, you can use `<DTTableViewDataStorageUpdating>` protocol and in particular, it's method
+If you wish to customize animations more, you can use `<DTDataStorageUpdating>` protocol and in particular, it's method
 
 ```objective-c
 - (void)performAnimation:(void(^)(UITableView *))animationBlock;
@@ -97,4 +97,4 @@ Keep in mind, however, that in this case, management of datasource needs to be a
 
 # Examples
 
-All examples in example project have been updated to new architecture and two new examples have been added to illustrate usage of `DTTableViewCoreDataStorage` API. If you are unsure of something, feel free to contact me or create issue on github. Thanks for reading!
+All examples in example project have been updated to new architecture and two new examples have been added to illustrate usage of `DTCoreDataStorage` API. If you are unsure of something, feel free to contact me or create issue on github. Thanks for reading!
