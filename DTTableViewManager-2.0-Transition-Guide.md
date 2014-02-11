@@ -44,9 +44,26 @@ Previously, in 1.x all table models were queried with method
                                     inScopeIndex:(int)scope;
 ```
 
-to determine, whether they should show in current search results. When `DTTableViewMemoryStorage` used, this does not change. 
+to determine, whether they should show in current search results. 
 
-For `DTCoreDataStorage`, however, you will need to subclass it, and implement optional `<DTStorage>` protocol method.
+#### DTTableViewMemoryStorage
+
+Starting with [2.2](https://github.com/DenHeadless/DTTableViewManager/releases/tag/2.2.0), `DTModelSearching` protocol is deprecated. Please use memoryStorage setSearchingBlock:forModelClass: method.
+
+```objective-c
+[self.memoryStorage setSearchingBlock:^BOOL(id model, NSString *searchString, NSInteger searchScope, DTSectionModel *section) 
+	{
+        Example * example  = model;
+        if ([example.text rangeOfString:searchString].location == NSNotFound)
+        {
+            return NO;
+        }
+        return YES;
+    } forModelClass:[Example class]];
+``` 
+#### DTCoreDataStorage
+
+For `DTCoreDataStorage`, you will need to subclass it, and implement optional `DTStorage` protocol method.
 
 ```objective-c
 - (instancetype)searchingStorageForSearchString:(NSString *)searchString
