@@ -3,33 +3,33 @@
 <table>
 <tr><th colspan=2 style="text-align:center;">Key classes</th></tr>
 	<tr>
-	<td>DTTableViewController</td>
+	<td><a href="https://github.com/DenHeadless/DTTableViewManager/wiki/API-quickstart#dttableviewcontroller">DTTableViewController</a></td>
 	<td>Your UIViewController, that presents tableView, needs to subclass* this class. This class implements all UITableViewDatasource methods.</td>
 	</tr>
 	<tr>
-	<td>DTMemoryStorage</td>
+	<td><a href="https://github.com/DenHeadless/DTTableViewManager/wiki/API-quickstart#dtmemorystorage">DTMemoryStorage</a></td>
 	<td>Class responsible for holding tableView models. It is used as a default storage by DTTableViewManager.</td>
 	</tr>
 	<tr>
-	<td>DTCoreDataStorage</td>
-	<td>Class used to display data, using `NSFetchedResultsController`.</td>
+	<td><a href="https://github.com/DenHeadless/DTTableViewManager/wiki/API-quickstart#dtcoredatastorage">DTCoreDataStorage</a></td>
+	<td>Storage class used to display data, using `NSFetchedResultsController`.</td>
 	</tr>
 	<tr>
-	<td>DTSectionModel</td>
+	<td><a href="https://github.com/DenHeadless/DTTableViewManager/wiki/API-quickstart#dtsectionmodel">DTSectionModel</a></td>
 	<td> Object, representing section in UITableView. Basically has three properties - array of objects, headerModel and footerModel.</td>
 	</tr>
 <tr><th colspan=2 style="text-align:center;">Protocols</th></tr>
 	<tr>
-	<td>DTModelTransfer</td>
+	<td><a href="https://github.com/DenHeadless/DTTableViewManager/wiki/API-quickstart#dtmodeltransfer">DTModelTransfer</a></td>
 	<td> Protocol, which methods are used to transfer model to UITableViewCell subclass, that will be representing it.</td>
 	</tr>
 	<tr>
-	<td>DTTableViewControllerEvents</td>
+	<td><a href="https://github.com/DenHeadless/DTTableViewManager/wiki/API-quickstart#dttableviewcontrollerevents">DTTableViewControllerEvents</a></td>
 	<td> Protocol, that is adopted by DTTableViewController and allows to react to different DTTableViewController events.</td>
 	</tr>
 <tr><th colspan=2 style="text-align:center;">Convenience classes (optional)</th></tr>
 	<tr>
-	<td>DTTableViewCell</td>
+	<td><a href="https://github.com/DenHeadless/DTTableViewManager/wiki/API-quickstart#dttableviewcell">DTTableViewCell</a></td>
 	<td> UITableViewCell subclass, conforming to `DTModelTransfer` protocol. </td>
 	</tr>
 </table>
