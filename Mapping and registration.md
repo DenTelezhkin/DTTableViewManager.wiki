@@ -31,10 +31,10 @@ DTTableViewManager has support for some Foundation and Swift classes used as mod
 ```
 
 Supported Foundation types:
-* NSString
+* NSString / NSMutableString
 * NSNumber
-* NSArray
-* NSDictionary
+* NSArray / NSMutableArray
+* NSDictionary / NSMutableDictionary
 * NSDate
 
 Supported Swift types:
@@ -42,3 +42,5 @@ Supported Swift types:
 * Array
 * Dictionary
 * Any NSNumber counterpart, like Int, Double, Float, etc. 
+
+Keep in mind, that similar types get merged together, so for example String, NSString and NSMutableString are considered a same type, and stored as NSString by DTTableViewManager. 
