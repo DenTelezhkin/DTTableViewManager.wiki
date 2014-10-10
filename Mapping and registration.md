@@ -21,3 +21,24 @@ DTTableViewController provides methods to register custom xibs for cells, header
 ```objective-c
 [self registerNibNamed:@"Foo" forHeaderClass:[HeaderView class] forModelClass:[HeaderModel class]];
 ```
+
+### Foundation and Swift types
+
+DTTableViewManager has support for some Foundation and Swift classes used as models for mapping. For example, you could register NSString as a model for Header.
+
+```objective-c
+[self registerHeaderClass:[HeaderView class] forModelClass:[NSString class]];
+```
+
+Supported Foundation types:
+* NSString
+* NSNumber
+* NSArray
+* NSDictionary
+* NSDate
+
+Supported Swift types:
+* String
+* Array
+* Dictionary
+* Any NSNumber counterpart, like Int, Double, Float, etc. 
