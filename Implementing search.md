@@ -30,3 +30,11 @@ In this scenario you don't have models to filter, and you can't fetch them from 
 ```objective-c
 [self.memoryStorage setItems:suggestions forSectionIndex:0];
 ```
+
+### Reacting to changes 
+
+3.0 release introduces DTTableViewControllerEvents protocol, that helps you to react to storage changes. It's particularly important with search, since you might be wanting to display a message, if your search does not return anything, or hide UITableView with results. To do that, implement
+
+```objective-c
+- (void)tableControllerDidEndSearch;
+```
