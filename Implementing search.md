@@ -1,4 +1,6 @@
-Implementing search differs slightly depending on your data source and your needs. The first case is when you have all data models in memory. We'll use `DTMemoryStorage` for that.
+Implementing search differs slightly depending on your data source and your needs. In all cases you will need to connect UISearchBar outlet to your DTTableViewController instance. 
+
+The first case is when you have all data models in memory. We'll use `DTMemoryStorage` for that.
 
 ### DTMemoryStorage 
 
