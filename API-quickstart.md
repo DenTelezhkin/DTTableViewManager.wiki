@@ -12,7 +12,7 @@
 	</tr>
 	<tr>
 	<td><a href="https://github.com/DenHeadless/DTTableViewManager/wiki/API-quickstart#dtcoredatastorage">DTCoreDataStorage</a></td>
-	<td>Storage class used to display data, using `NSFetchedResultsController`.</td>
+	<td>Storage class used to display data, using NSFetchedResultsController.</td>
 	</tr>
 	<tr>
 	<td><a href="https://github.com/DenHeadless/DTTableViewManager/wiki/API-quickstart#dtsectionmodel">DTSectionModel</a></td>
