@@ -4,7 +4,7 @@
 <tr><th colspan=2 style="text-align:center;">Key classes</th></tr>
 	<tr>
 	<td><a href="https://github.com/DenHeadless/DTTableViewManager/wiki/API-quickstart#dttableviewcontroller">DTTableViewController</a></td>
-	<td>Your UIViewController, that presents tableView, needs to subclass* this class. This class implements all UITableViewDatasource methods.</td>
+	<td>Your UIViewController, that presents tableView, needs to subclass this class. This class implements all UITableViewDatasource methods.</td>
 	</tr>
 	<tr>
 	<td><a href="https://github.com/DenHeadless/DTTableViewManager/wiki/API-quickstart#dtmemorystorage">DTMemoryStorage</a></td>
